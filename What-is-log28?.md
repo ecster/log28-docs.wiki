@@ -12,4 +12,4 @@ No registration or account information is required, log28 stores your period tra
 
 You can export (backup) your data from the app and and import (restore) it to a new install of the app. 
 
-<img src="screenshot.png" width="280"/>
+<img src="master/screenshot.png" width="280"/>
